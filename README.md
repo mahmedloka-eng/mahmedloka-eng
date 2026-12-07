@@ -1,6 +1,6 @@
 # 💫 About Me:
 ## Hi there 👋
-I'm a Junior AI Engineer, currently going deep on building AI systems from first principles through SAIR (Sudanese AI Research Organization).<br>
+I'm a AI Engineer, currently going deep on building AI systems from first principles through SAIR (Sudanese AI Research Organization).<br>
 
 
 ## 🌐 Socials:
